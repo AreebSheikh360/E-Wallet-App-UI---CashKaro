@@ -35,19 +35,19 @@ The project focuses on building a modern digital wallet interface inspired by re
 
 | Splash | Login | Home |
 |--------|-------|------|
-| ![Splash](screenshots/splash.png) | ![Login](screenshots/login.png%20(2)) | ![Home](screenshots/home1.png) |
+| ![Splash](screenshots/splash.png.jpeg) | ![Login](screenshots/login.png%20(2).jpeg) | ![Home](screenshots/home1.png.jpeg) |
 
 | Sign Up Step 1 | Sign Up Step 2 | Sign Up Step 3 |
 |----------------|----------------|----------------|
-| ![Sign Up Step 1](screenshots/signup_step_1.png) | ![Sign Up Step 2](screenshots/signup_step_2.png) | ![Sign Up Step 3](screenshots/signup_step_3.png) |
+| ![Sign Up Step 1](screenshots/signup_step_1.png.jpeg) | ![Sign Up Step 2](screenshots/signup_step_2.png.jpeg) | ![Sign Up Step 3](screenshots/signup_step_3.png.jpeg) |
 
 | Sign Up Step 4 | Transfer | Bank Transfer |
 |----------------|----------|---------------|
-| ![Sign Up Step 4](screenshots/signup_step_4.png) | ![Transfer](screenshots/transfer.png) | ![Bank Transfer](screenshots/bank_transfer.png) |
+| ![Sign Up Step 4](screenshots/signup_step_4.png.jpeg) | ![Transfer](screenshots/transfer.png.jpeg) | ![Bank Transfer](screenshots/bank_transfer.png.jpeg) |
 
 | Friend Transfer | Success |
 |-----------------|---------|
-| ![Friend Transfer](screenshots/friend_transfer.png) | ![Success](screenshots/success.png) |
+| ![Friend Transfer](screenshots/friend_transfer.png.jpeg) | ![Success](screenshots/success.png.jpeg) |
 
 ## 🎥 Demo
 
